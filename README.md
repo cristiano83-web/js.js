@@ -1,1 +1,2 @@
-# js.js
+# curso-js
+exercicios javascript :D
